@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhishek Ramani | Java Backend Developer & MCA Student Portfolio</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Professional portfolio of Abhishek Ramani, a Java Backend Developer and MCA Student specializing in Java, Servlets, JSP, JDBC, MySQL, and clean software engineering architecture.">
+    <meta name="keywords"
+        content="Java, Backend Developer, Java Developer, JSP, Servlets, JDBC, MySQL, Software Engineer, Abhishek Ramani, MCA Student, Portfolio">
+    <meta name="author" content="Abhishek Ramani">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ==========================================
+         HEADER / NAVIGATION
+         ========================================== -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="#hero" id="brand-logo">
+                    <i class="bi bi-terminal-fill text-accent"></i> Abhishek<span>.</span>Ramani
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#hero" id="nav-hero-link">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about" id="nav-about-link">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#skills" id="nav-skills-link">Skills</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projects" id="nav-projects-link">Projects</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#think" id="nav-think-link">How I Think</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact" id="nav-contact-link">Contact</a>
+                        </li>
+                        <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                            <a href="assets/Abhishek_Ramani_Resume.pdf" class="btn btn-custom-outline btn-sm w-100"
+                                download id="nav-resume-btn">
+                                <i class="bi bi-file-earmark-pdf-fill me-1"></i> Resume
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ==========================================
+             SECTION 1: HERO
+             ========================================== -->
+        <section id="hero" class="d-flex align-items-center">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="hero-subtitle">SYSTEM.OUT.PRINTLN("HELLO WORLD");</div>
+                        <h1 class="hero-title">Abhishek Ramani</h1>
+                        <p class="h5 text-accent mb-3 fw-normal">Java Backend Developer | MCA Student</p>
+                        <p class="hero-tagline">
+                            Passionate about building scalable web applications using Java, Servlets, JSP, JDBC, and
+                            MySQL. Focused on solving real-world problems through clean architecture and efficient
+                            backend solutions.
+                        </p>
+                        <div class="d-flex flex-wrap gap-3 mt-4">
+                            <a href="#projects" class="btn btn-custom-primary" id="hero-projects-btn">View Projects</a>
+                            <a href="assets/Abhishek_Ramani_Resume.pdf" class="btn btn-custom-outline" download
+                                id="hero-resume-btn">
+                                <i class="bi bi-download me-2"></i>Download Resume
+                            </a>
+                            <a href="#contact" class="btn btn-custom-secondary" id="hero-contact-btn">Contact Me</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 hero-illustration-container d-none d-lg-block">
+                        <img src="assets/hero-code.png" alt="Java Code Editor Screenshot" id="hero-img">
+                    </div>
+                </div>
+
+                <!-- Highlight Cards Grid -->
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 hero-highlights">
+                    <div class="col">
+                        <div class="highlight-card" id="hl-java">
+                            <div class="icon-wrap">
+                                <i class="bi bi-code-square"></i>
+                            </div>
+                            <h4>Java Backend Dev</h4>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="highlight-card" id="hl-student">
+                            <div class="icon-wrap">
+                                <i class="bi bi-mortarboard-fill"></i>
+                            </div>
+                            <h4>MCA Student</h4>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="highlight-card" id="hl-projects">
+                            <div class="icon-wrap">
+                                <i class="bi bi-folder-symlink-fill"></i>
+                            </div>
+                            <h4>Multiple Projects Built</h4>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="highlight-card" id="hl-problem-solver">
+                            <div class="icon-wrap">
+                                <i class="bi bi-cpu-fill"></i>
+                            </div>
+                            <h4>Problem Solver</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 2: ABOUT ME
+             ========================================== -->
+        <section id="about">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-5 order-2 order-lg-1">
+                        <div class="about-terminal" id="terminal-about">
+                            <div class="terminal-header">
+                                <div class="terminal-dots">
+                                    <span class="terminal-dot red"></span>
+                                    <span class="terminal-dot yellow"></span>
+                                    <span class="terminal-dot green"></span>
+                                </div>
+                                <span class="terminal-title">about_me.java</span>
+                            </div>
+                            <div class="terminal-body">
+                                <div class="terminal-line">
+                                    <span class="text-muted">// about_me.java - Developer Profile Class</span>
+                                </div>
+                                <div class="terminal-line">
+                                    <span class="text-accent">public class</span> <span
+                                        class="text-white fw-bold">AbhishekRamani</span> {
+                                </div>
+                                <div class="terminal-line ps-3">
+                                    <span class="text-accent">private final</span> <span
+                                        class="text-white">String</span> status = <span class="text-success">"Pursuing
+                                        MCA"</span>;
+                                </div>
+                                <div class="terminal-line ps-3">
+                                    <span class="text-accent">private final</span> <span
+                                        class="text-white">String</span> background = <span class="text-success">"BCA
+                                        Graduate"</span>;
+                                </div>
+                                <div class="terminal-line ps-3">
+                                    <span class="text-accent">private final</span> <span
+                                        class="text-white">String[]</span> specialties = {
+                                </div>
+                                <div class="terminal-line ps-5">
+                                    <span class="text-success">"Java"</span>, <span
+                                        class="text-success">"Servlets"</span>, <span class="text-success">"JSP"</span>,
+                                    <span class="text-success">"JDBC"</span>, <span class="text-success">"MySQL"</span>
+                                </div>
+                                <div class="terminal-line ps-3">
+                                    };
+                                </div>
+                                <br>
+                                <div class="terminal-line ps-3">
+                                    <span class="text-accent">public void</span> <span
+                                        class="text-white">executeCode</span>() {
+                                </div>
+                                <div class="terminal-line ps-5">
+                                    <span class="text-white">System</span>.out.println(
+                                </div>
+                                <div class="terminal-line ps-5 ms-3">
+                                    <span class="text-success">"Focused on scalable databases, clean MVC "</span> +
+                                </div>
+                                <div class="terminal-line ps-5 ms-3">
+                                    <span class="text-success">"architectures, and robust backend logic."</span>
+                                </div>
+                                <div class="terminal-line ps-5">
+                                    );
+                                </div>
+                                <div class="terminal-line ps-3">
+                                    }
+                                </div>
+                                <div class="terminal-line">
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-7 order-1 order-lg-2">
+                        <h2 class="section-title">About Me</h2>
+                        <p class="section-subtitle">A backend developer who builds solutions from the database up.</p>
+
+                        <div class="about-text">
+                            <p>
+                                Hi! I'm Abhishek Ramani. I'm a technology enthusiast currently pursuing my Master of
+                                Computer Applications (MCA), having completed my Bachelor of Computer Applications
+                                (BCA). My journey into software development started with a curiosity about how the web
+                                works, but quickly shifted to the engine running under the hood: backend architecture.
+                            </p>
+                            <p>
+                                I love working with Java because of its strict type system, robust OOP patterns, and
+                                reliable enterprise capabilities. While frontends determine how things look, I'm
+                                passionate about how things scale, store, and secure. Whether it is designing relational
+                                database tables, managing HTTP session lifecycles, or optimizing database queries using
+                                JDBC, I find deep satisfaction in building robust systems that developers and users can
+                                trust.
+                            </p>
+                            <p>
+                                I believe that being a backend developer is about constant curiosity. I spend my time
+                                reading technical documentation, understanding how servlet containers handle life
+                                cycles, and practicing system design principles to write code that is clean,
+                                maintainable, and easy to explain.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 3: SKILLS
+             ========================================== -->
+        <section id="skills">
+            <div class="container">
+                <div class="text-center text-lg-start">
+                    <h2 class="section-title">My Tech Stack</h2>
+                    <p class="section-subtitle">Clean code requires practical tools and foundational knowledge. Here is
+                        what I bring to the table.</p>
+                </div>
+
+                <div class="skills-grid mt-4">
+                    <!-- Languages -->
+                    <div class="skill-category-card" id="skill-cat-languages">
+                        <h3 class="skill-category-title">
+                            <i class="bi bi-braces"></i> Programming
+                        </h3>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="bi bi-cup-hot-fill"></i></div>
+                            <div class="skill-details">
+                                <h4>Java</h4>
+                                <p>OOP principles, inheritance, multithreading foundation, collections framework, and
+                                    clean object design.</p>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="bi bi-filetype-sql"></i></div>
+                            <div class="skill-details">
+                                <h4>SQL</h4>
+                                <p>Relational table design, primary/foreign key indexing, structured queries, joins, and
+                                    database logic.</p>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="bi bi-filetype-js"></i></div>
+                            <div class="skill-details">
+                                <h4>JavaScript</h4>
+                                <p>Dynamic scripting, event loop, handling form validation, DOM manipulation, and AJAX
+                                    requests.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend Development -->
+                    <div class="skill-category-card" id="skill-cat-backend">
+                        <h3 class="skill-category-title">
+                            <i class="bi bi-gear-fill"></i> Backend Core
+                        </h3>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="bi bi-server"></i></div>
+                            <div class="skill-details">
+                                <h4>Servlets</h4>
+                                <p>Handling HTTP requests/responses, request dispatching, filter architectures, and
+                                    servlet lifecycles.</p>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="bi bi-layout-text-sidebar-reverse"></i></div>
+                            <div class="skill-details">
+                                <h4>JSP</h4>
+                                <p>Building dynamic views, integrating JSTL tags, custom expressions, and maintaining
+                                    the MVC layout separation.</p>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="bi bi-database-fill-gear"></i></div>
+                            <div class="skill-details">
+                                <h4>JDBC</h4>
+                                <p>Managing connections, executing custom statements, processing result sets, and
+                                    utilizing transaction controls.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Database & Frontend -->
+                    <div class="skill-category-card" id="skill-cat-db-front">
+                        <h3 class="skill-category-title">
+                            <i class="bi bi-database-fill"></i> Database & UI
+                        </h3>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="bi bi-diagram-3-fill"></i></div>
+                            <div class="skill-details">
+                                <h4>MySQL</h4>
+                                <p>Database schemas, referential integrity, constraints, query profiling, and connection
+                                    pooling setups.</p>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="bi bi-bootstrap-fill"></i></div>
+                            <div class="skill-details">
+                                <h4>Bootstrap 5</h4>
+                                <p>Creating responsive layouts, CSS component libraries, utility grids, and clean visual
+                                    cards.</p>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="bi bi-filetype-html"></i></div>
+                            <div class="skill-details">
+                                <h4>HTML5 & CSS3</h4>
+                                <p>Semantic structuring, document layouts, customized typography, and modern responsive
+                                    CSS variables.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skill-category-card" id="skill-cat-tools">
+                        <h3 class="skill-category-title">
+                            <i class="bi bi-tools"></i> Development Tools
+                        </h3>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="bi bi-git"></i></div>
+                            <div class="skill-details">
+                                <h4>Git</h4>
+                                <p>Local version control, branch management, merge conflict resolution, and staging
+                                    operations.</p>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="bi bi-github"></i></div>
+                            <div class="skill-details">
+                                <h4>GitHub</h4>
+                                <p>Repository hosting, managing pull requests, open-source hosting, and code
+                                    collaboration flows.</p>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="bi bi-textarea-resize"></i></div>
+                            <div class="skill-details">
+                                <h4>Eclipse / VS Code</h4>
+                                <p>IDE development, debugger configurations, server integrations (Tomcat), and code
+                                    formatting utilities.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 4: PROJECTS
+             ========================================== -->
+        <section id="projects">
+            <div class="container">
+                <div class="row align-items-center mb-5">
+                    <div class="col-lg-6">
+                        <h2 class="section-title">Projects</h2>
+                        <p class="section-subtitle">Real-world web systems showing structured database logic, object
+                            lifecycle patterns, and custom routing.</p>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Project 1: Songbird -->
+                    <div class="col-lg-4 col-md-6">
+                        <article class="project-card" id="project-card-songbird">
+                            <div class="project-image-container">
+                                <img src="assets/project-songbird.png"
+                                    alt="Songbird Music Streaming Dashboard Illustration">
+                            </div>
+                            <div class="project-content">
+                                <h3 class="project-title">Songbird</h3>
+                                <p class="project-subtitle">Music Streaming Web Application</p>
+                                <div class="tech-badges-container">
+                                    <span class="tech-badge">HTML5</span>
+                                    <span class="tech-badge">CSS3</span>
+                                    <span class="tech-badge">PHP</span>
+                                    <span class="tech-badge">MySQL</span>
+                                </div>
+                                <div class="project-problem-solution">
+                                    <p><strong>Problem:</strong> Users need a central web interface to discover tracks
+                                        and handle personal playlist details dynamically without page resets breaking
+                                        playback sessions.</p>
+                                    <p><strong>Solution:</strong> Developed a PHP-based streaming platform utilizing
+                                        AJAX requests for track streaming metadata and relational database management.</p>
+                                </div>
+                            </div>
+
+                            <!-- Hidden Expandable Detail Area -->
+                            <div class="project-details-expanded" id="details-songbird">
+                                <div class="detail-section">
+                                    <div class="detail-section-title"><i class="bi bi-list-task"></i> Features</div>
+                                    <div class="detail-section-content">
+                                        <ul>
+                                            <li>Role-based user login and verification filters.</li>
+                                            <li>Dynamic custom playlist assembly with asynchronous track operations.
+                                            </li>
+                                            <li>Unified relational database containing tracks, albums, and artist references.
+                                            </li>
+                                            <li>Asynchronous music play state representation and track play counts.
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="detail-section">
+                                    <div class="detail-section-title"><i class="bi bi-exclamation-triangle-fill"></i>
+                                        Engineering Challenges</div>
+                                    <div class="detail-section-content">
+                                        <p><strong>Session Handling:</strong> Keeping track of active playlists and
+                                            user listening state securely across different pages. Solved by binding structured,
+                                            lightweight array representations within PHP's standard session storage (`$_SESSION`).</p>
+                                        <p><strong>Database Design:</strong> Managing relationship tables (users,
+                                            playlists, tracks) without creating expensive SQL nested-queries. Solved by tuning indexes on foreign keys and optimizing joins.</p>
+                                    </div>
+                                </div>
+                                <div class="detail-section mb-0">
+                                    <div class="detail-section-title"><i class="bi bi-lightbulb-fill"></i> Lessons
+                                        Learned</div>
+                                    <div class="detail-section-content">
+                                        <p>Designed a custom routing model in PHP to isolate public folders from
+                                            internal tracks. Gained experience in structure separation by decoupling SQL query logic from HTML templates.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-footer">
+                                <button class="btn btn-custom-outline btn-sm btn-project-toggle"
+                                    data-target="details-songbird" id="toggle-songbird">
+                                    Show Details <i class="bi bi-chevron-down ms-1"></i>
+                                </button>
+                                <div class="project-links">
+                                    <a href="https://github.com/Abhishekpatel2585/songbird" target="_blank"
+                                        rel="noopener noreferrer" class="project-link" title="View Source on GitHub"
+                                        id="github-songbird"><i class="bi bi-github"></i> Source</a>
+                                    <a href="https://songbird-music.vercel.app" target="_blank"
+                                        rel="noopener noreferrer" class="project-link" title="Live Application Demo"
+                                        id="demo-songbird"><i class="bi bi-box-arrow-up-right"></i> Demo</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Project 2: Study Buddies -->
+                    <div class="col-lg-4 col-md-6">
+                        <article class="project-card" id="project-card-study-buddies">
+                            <div class="project-image-container">
+                                <img src="assets/project-study-buddies.png"
+                                    alt="Het Study Buddies course management illustration">
+                            </div>
+                            <div class="project-content">
+                                <h3 class="project-title">Het..! Study Buddies</h3>
+                                <p class="project-subtitle">Course Management Platform</p>
+                                <div class="tech-badges-container">
+                                    <span class="tech-badge">PHP</span>
+                                    <span class="tech-badge">Django</span>
+                                    <span class="tech-badge">HTML5</span>
+                                    <span class="tech-badge">CSS3</span>
+                                    <span class="tech-badge">JavaScript</span>
+                                </div>
+                                <div class="project-problem-solution">
+                                    <p><strong>Problem:</strong> Students struggle to coordinate study groups and track
+                                        academic course sign-ups, updates, and group resource sharing on fragmented
+                                        platforms.</p>
+                                    <p><strong>Solution:</strong> Developed a collaborative portal integrating Django's core authentication
+                                        with PHP microservices to handle group discussions and course assets distribution.</p>
+                                </div>
+                            </div>
+
+                            <!-- Hidden Expandable Detail Area -->
+                            <div class="project-details-expanded" id="details-study-buddies">
+                                <div class="detail-section">
+                                    <div class="detail-section-title"><i class="bi bi-list-task"></i> Features</div>
+                                    <div class="detail-section-content">
+                                        <ul>
+                                            <li>Django-managed user login profiles and course registrations.</li>
+                                            <li>Dynamic PHP message board and collaborative chat rooms.</li>
+                                            <li>Study guide upload system with file integrity checks.</li>
+                                            <li>Admin management dashboard to configure courses.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="detail-section">
+                                    <div class="detail-section-title"><i class="bi bi-exclamation-triangle-fill"></i>
+                                        Engineering Challenges</div>
+                                    <div class="detail-section-content">
+                                        <p><strong>Multi-Stack Integration:</strong> Sharing session tokens and keeping user contexts
+                                            aligned between Django (Python) and PHP servers. Resolved by setting up shared database tokens and cross-origin headers.</p>
+                                        <p><strong>Concurrent Registrations:</strong> Preventing database locking issues when multiple users sign up for popular groups simultaneously. Addressed via database transaction locks.</p>
+                                    </div>
+                                </div>
+                                <div class="detail-section mb-0">
+                                    <div class="detail-section-title"><i class="bi bi-lightbulb-fill"></i> Lessons
+                                        Learned</div>
+                                    <div class="detail-section-content">
+                                        <p>Gained hands-on experience in cross-framework integration, database schema migration safety, and setting up centralized MySQL tables used by multiple applications.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-footer">
+                                <button class="btn btn-custom-outline btn-sm btn-project-toggle"
+                                    data-target="details-study-buddies" id="toggle-study-buddies">
+                                    Show Details <i class="bi bi-chevron-down ms-1"></i>
+                                </button>
+                                <div class="project-links">
+                                    <a href="https://github.com/Abhishekpatel2585/study-buddies" target="_blank"
+                                        rel="noopener noreferrer" class="project-link" title="View Source on GitHub"
+                                        id="github-study-buddies"><i class="bi bi-github"></i> Source</a>
+                                    <a href="https://studybuddies-mca.vercel.app" target="_blank"
+                                        rel="noopener noreferrer" class="project-link" title="Live Application Demo"
+                                        id="demo-study-buddies"><i class="bi bi-box-arrow-up-right"></i> Demo</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Project 3: Kids Villa -->
+                    <div class="col-lg-4 col-md-6">
+                        <article class="project-card" id="project-card-kids-villa">
+                            <div class="project-image-container">
+                                <img src="assets/project-kids-villa.png"
+                                    alt="Kids Villa E-Commerce Platform Illustration">
+                            </div>
+                            <div class="project-content">
+                                <h3 class="project-title">Kid's Villa</h3>
+                                <p class="project-subtitle">E-Commerce Platform</p>
+                                <div class="tech-badges-container">
+                                    <span class="tech-badge">HTML5</span>
+                                    <span class="tech-badge">CSS3</span>
+                                    <span class="tech-badge">JavaScript</span>
+                                    <span class="tech-badge">PHP</span>
+                                    <span class="tech-badge">MySQL</span>
+                                </div>
+                                <div class="project-problem-solution">
+                                    <p><strong>Problem:</strong> Boutique retail owners need an easy inventory-managed
+                                        web shop that does not slow down user browsing during dynamic sorting and
+                                        shopping cart updates.</p>
+                                    <p><strong>Solution:</strong> Constructed a responsive toy-store storefront equipped
+                                        with PHP session-based carts, inventory monitors, and MySQL invoice database tables.</p>
+                                </div>
+                            </div>
+
+                            <!-- Hidden Expandable Detail Area -->
+                            <div class="project-details-expanded" id="details-kids-villa">
+                                <div class="detail-section">
+                                    <div class="detail-section-title"><i class="bi bi-list-task"></i> Features</div>
+                                    <div class="detail-section-content">
+                                        <ul>
+                                            <li>Dynamic catalog sorting and filtering using client-side JavaScript.</li>
+                                            <li>Responsive shopping cart storing quantities dynamically in PHP sessions.</li>
+                                            <li>Secure order logging and invoice processing with database transaction controls.</li>
+                                            <li>Simple admin control panel to manage toy inventory list.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="detail-section">
+                                    <div class="detail-section-title"><i class="bi bi-exclamation-triangle-fill"></i>
+                                        Engineering Challenges</div>
+                                    <div class="detail-section-content">
+                                        <p><strong>Cart Management:</strong> Designing a robust cart handling script that updates
+                                            session storage via AJAX calls without page refreshes disrupting user browsing flow.</p>
+                                        <p><strong>SQL Injection Prevention:</strong> Protecting invoice input variables from malicious injections.
+                                            Solved by using PHP Data Objects (PDO) and pre-compiling statements with bind variables.</p>
+                                    </div>
+                                </div>
+                                <div class="detail-section mb-0">
+                                    <div class="detail-section-title"><i class="bi bi-lightbulb-fill"></i> Lessons
+                                        Learned</div>
+                                    <div class="detail-section-content">
+                                        <p>Understood the balance between client-side and server-side validation. Handled inventory verification on the server using PHP PDO rather than trusting client variables.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-footer">
+                                <button class="btn btn-custom-outline btn-sm btn-project-toggle"
+                                    data-target="details-kids-villa" id="toggle-kids-villa">
+                                    Show Details <i class="bi bi-chevron-down ms-1"></i>
+                                </button>
+                                <div class="project-links">
+                                    <a href="https://github.com/Abhishekpatel2585/kids-villa" target="_blank"
+                                        rel="noopener noreferrer" class="project-link" title="View Source on GitHub"
+                                        id="github-kids-villa"><i class="bi bi-github"></i> Source</a>
+                                    <a href="https://kidsvilla-ecommerce.vercel.app" target="_blank"
+                                        rel="noopener noreferrer" class="project-link" title="Live Application Demo"
+                                        id="demo-kids-villa"><i class="bi bi-box-arrow-up-right"></i> Demo</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 5: HOW I THINK (SIGNATURE SECTION)
+             ========================================== -->
+        <section id="think">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="section-title">How I Think</h2>
+                    <p class="section-subtitle mx-auto">"I don't just write code. I analyze problems, evaluate options,
+                        make decisions, and build solutions."</p>
+                </div>
+
+                <div class="think-container" id="case-study-widget">
+                    <!-- Tab Buttons -->
+                    <div class="think-nav-tabs">
+                        <button class="think-tab-btn active" data-tab="cs-auth" id="tab-auth">
+                            <span class="tab-num">CASE STUDY 01</span>
+                            Playlist Authentication
+                        </button>
+                        <button class="think-tab-btn" data-tab="cs-persistence" id="tab-persistence">
+                            <span class="tab-num">CASE STUDY 02</span>
+                            Enrollment Persistence
+                        </button>
+                        <button class="think-tab-btn" data-tab="cs-security" id="tab-security">
+                            <span class="tab-num">CASE STUDY 03</span>
+                            SQL Injection Defense
+                        </button>
+                    </div>
+
+                    <!-- Tab Content Pane 1: Authentication -->
+                    <div class="think-content-pane active" id="cs-auth">
+                        <div class="row g-4">
+                            <div class="col-lg-4">
+                                <h4 class="mb-3 text-accent"><i class="bi bi-shield-lock-fill me-2"></i>Access Control
+                                </h4>
+                                <p class="text-secondary-custom">
+                                    In web portals like Songbird, users should only view and edit their own private
+                                    playlist collections. This requires validating user identity on every request before
+                                    serving playlist details.
+                                </p>
+                            </div>
+                            <div class="col-lg-8">
+                                <div class="process-flow">
+                                    <!-- Problem -->
+                                    <div class="process-step active-step" id="cs1-step-prob">
+                                        <div class="process-step-header">01. Problem</div>
+                                        <div class="process-step-title">Restrict unauthorized playlist routes</div>
+                                        <div class="process-step-content">Prevent users from accessing playlist datasets
+                                            by changing parameters in the URL bar (e.g., `playlist.php?id=99`).</div>
+                                    </div>
+                                    <!-- Analysis -->
+                                    <div class="process-step" id="cs1-step-anal">
+                                        <div class="process-step-header">02. Analysis</div>
+                                        <div class="process-step-title">Evaluate state representation</div>
+                                        <div class="process-step-content">We need a secure, server-side identifier
+                                            associated with the client request that cannot be spoofed by updating
+                                            client-side properties.</div>
+                                    </div>
+                                    <!-- Decisions -->
+                                    <div class="process-step" id="cs1-step-dec">
+                                        <div class="process-step-header">03. Options & Decisions</div>
+                                        <div class="process-step-title">URL Parameters vs. Cookies vs. Sessions</div>
+                                        <div class="process-step-content">
+                                            <div class="compare-container">
+                                                <div class="compare-card">
+                                                    <div class="compare-title text-danger"><i
+                                                            class="bi bi-x-circle-fill"></i> URL Parameters</div>
+                                                    <div class="compare-body">Easily manipulated in user queries. Highly
+                                                        unsafe for accessing sensitive files.</div>
+                                                </div>
+                                                <div class="compare-card chosen">
+                                                    <div class="compare-title text-success"><i
+                                                            class="bi bi-check-circle-fill"></i> Session Storage</div>
+                                                    <div class="compare-body">Managed server-side via PHP session variables. Secure
+                                                         mapping to PHPSESSID cookie.</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Implementation -->
+                                    <div class="process-step" id="cs1-step-impl">
+                                        <div class="process-step-header">04. Implementation</div>
+                                        <div class="process-step-title">PHP Sessions and Redirect Headers</div>
+                                        <div class="process-step-content">
+                                            Check for active user authentication arrays in standard PHP session variables before loading details.
+                                            <pre><code>// Secure playlist access validation in PHP
+session_start();
+
+if (!isset($_SESSION['current_user'])) {
+    // Redirect to login if user session is not set
+    header("Location: login.php");
+    exit();
+} else {
+    // User is authenticated, proceed to load playlist details
+    $userId = $_SESSION['current_user']['id'];
+}</code></pre>
+                                        </div>
+                                    </div>
+                                    <!-- Result & Lessons -->
+                                    <div class="process-step" id="cs1-step-res">
+                                        <div class="process-step-header">05. Results & Lessons</div>
+                                        <div class="process-step-title">Secure & Maintainable Access Control</div>
+                                        <div class="process-step-content">
+                                            <strong>Result:</strong> Authenticated access only. Unauthorized users are
+                                            blocked from loading details.<br>
+                                            <strong>Lessons:</strong> Decouple authorization logic from business
+                                            controllers. Implementing early filtration avoids repetitive auth checks.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab Content Pane 2: Persistence -->
+                    <div class="think-content-pane" id="cs-persistence">
+                        <div class="row g-4">
+                            <div class="col-lg-4">
+                                <h4 class="mb-3 text-accent"><i class="bi bi-hdd-network-fill me-2"></i>Data Life Cycles
+                                </h4>
+                                <p class="text-secondary-custom">
+                                    Educational applications like Study Buddies require enrollment logs to survive
+                                    application shutdowns, server recycles, and user sessions. Data must be kept soundly
+                                    and durably.
+                                </p>
+                            </div>
+                            <div class="col-lg-8">
+                                <div class="process-flow">
+                                    <!-- Problem -->
+                                    <div class="process-step active-step" id="cs2-step-prob">
+                                        <div class="process-step-header">01. Problem</div>
+                                        <div class="process-step-title">Maintain student logs permanently</div>
+                                        <div class="process-step-content">Ensure registration history, logs, and course
+                                            rosters persist securely after server sessions end.</div>
+                                    </div>
+                                    <!-- Analysis -->
+                                    <div class="process-step" id="cs2-step-anal">
+                                        <div class="process-step-header">02. Analysis</div>
+                                        <div class="process-step-title">Assess persistence requirements</div>
+                                        <div class="process-step-content">Compare ephemeral memory containers versus
+                                            persistent relational frameworks, ensuring data integrity during
+                                            transactional updates.</div>
+                                    </div>
+                                    <!-- Decisions -->
+                                    <div class="process-step" id="cs2-step-dec">
+                                        <div class="process-step-header">03. Options & Decisions</div>
+                                        <div class="process-step-title">Session Storage vs. Database Storage</div>
+                                        <div class="process-step-content">
+                                            <div class="compare-container">
+                                                <div class="compare-card">
+                                                    <div class="compare-title text-danger"><i
+                                                            class="bi bi-x-circle-fill"></i> Session Storage</div>
+                                                    <div class="compare-body">Volatile, stored in server heap. Cleared
+                                                         upon backend server termination.</div>
+                                                </div>
+                                                <div class="compare-card chosen">
+                                                    <div class="compare-title text-success"><i
+                                                            class="bi bi-check-circle-fill"></i> RDBMS (MySQL)</div>
+                                                    <div class="compare-body">ACID compliant, reliable. Indexes enable
+                                                        optimized queries on large tables.</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Implementation -->
+                                    <div class="process-step" id="cs2-step-impl">
+                                        <div class="process-step-header">04. Implementation</div>
+                                        <div class="process-step-title">Django ORM Atomic Transactions</div>
+                                        <div class="process-step-content">
+                                            Wrap database operations within Django's `transaction.atomic` block to enforce atomicity and roll back all actions on failure.
+                                            <pre><code class="language-python"># Persistent enrollment transaction control in Django
+from django.db import transaction
+
+@transaction.atomic
+def enroll_student(request, course_id, student_id):
+    # 1. Insert student enrollment record
+    enrollment = Enrollment(student_id=student_id, course_id=course_id)
+    enrollment.save()
+    
+    # 2. Update course capacity atomically
+    course = Course.objects.select_for_update().get(id=course_id)
+    course.enrolled_count += 1
+    course.save()</code></pre>
+                                        </div>
+                                    </div>
+                                    <!-- Result & Lessons -->
+                                    <div class="process-step" id="cs2-step-res">
+                                        <div class="process-step-header">05. Results & Lessons</div>
+                                        <div class="process-step-title">Atomic & Resilient Transactions</div>
+                                        <div class="process-step-content">
+                                            <strong>Result:</strong> Course capacities and enrollment indices remain
+                                            synchronized, even if errors occur during query runs.<br>
+                                            <strong>Lessons:</strong> Business data belongs in persistent storage.
+                                            Always manage concurrent operations with select_for_update and utilize Django's transaction decorators to prevent partial writes.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab Content Pane 3: Security -->
+                    <div class="think-content-pane" id="cs-security">
+                        <div class="row g-4">
+                            <div class="col-lg-4">
+                                <h4 class="mb-3 text-accent"><i class="bi bi-shield-fill-check me-2"></i>Data
+                                    Sanitization</h4>
+                                <p class="text-secondary-custom">
+                                    Securing inputs is paramount in backend software engineering. Raw inputs should
+                                    never be dynamically concatenated into structural query syntax.
+                                </p>
+                            </div>
+                            <div class="col-lg-8">
+                                <div class="process-flow">
+                                    <!-- Problem -->
+                                    <div class="process-step active-step" id="cs3-step-prob">
+                                        <div class="process-step-header">01. Problem</div>
+                                        <div class="process-step-title">SQL Injection Vulnerabilities</div>
+                                        <div class="process-step-content">Raw input values (e.g. `' OR '1'='1`)
+                                            dynamically appended to statements can modify query logic and compromise
+                                            database schemas.</div>
+                                    </div>
+                                    <!-- Analysis -->
+                                    <div class="process-step" id="cs3-step-anal">
+                                        <div class="process-step-header">02. Analysis</div>
+                                        <div class="process-step-title">Analyze execution mechanisms</div>
+                                        <div class="process-step-content">Evaluate JDBC options that separate SQL logic
+                                            from parameter values during database parsing.</div>
+                                    </div>
+                                    <!-- Decisions -->
+                                    <div class="process-step" id="cs3-step-dec">
+                                        <div class="process-step-header">03. Options & Decisions</div>
+                                        <div class="process-step-title">Statement vs. PreparedStatement</div>
+                                        <div class="process-step-content">
+                                            <div class="compare-container">
+                                                <div class="compare-card">
+                                                    <div class="compare-title text-danger"><i
+                                                            class="bi bi-x-circle-fill"></i> Standard Statement</div>
+                                                    <div class="compare-body">Executes dynamic text concatenation. Input
+                                                        values are compiled as SQL commands.</div>
+                                                </div>
+                                                <div class="compare-card chosen">
+                                                    <div class="compare-title text-success"><i
+                                                            class="bi bi-check-circle-fill"></i> PreparedStatement</div>
+                                                    <div class="compare-body">Pre-compiles structural SQL. Parameters
+                                                        are bounded separately, neutralizing injection risks.</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Implementation -->
+                                    <div class="process-step" id="cs3-step-impl">
+                                        <div class="process-step-header">04. Implementation</div>
+                                        <div class="process-step-title">Bind Variables Configuration</div>
+                                        <div class="process-step-content">
+                                            Refactor code to replace string concatenation with parameter placeholders
+                                            (`?`) and type-safe bind setters.
+                                            <pre><code>// Preventing SQL Injection using PreparedStatement parameter binding
+String inputUsername = request.getParameter("username");
+String query = "SELECT id, password_hash, role FROM users WHERE username = ?";
+
+try (Connection conn = DBConnection.getConnection();
+     PreparedStatement pstmt = conn.prepareStatement(query)) {
+     
+    // Parameter is safely escaped and bound; SQL parser treats it strictly as data
+    pstmt.setString(1, inputUsername); 
+    
+    try (ResultSet rs = pstmt.executeQuery()) {
+        if (rs.next()) {
+            // Retrieve hashed password and verify
+        }
+    }
+}</code></pre>
+                                        </div>
+                                    </div>
+                                    <!-- Result & Lessons -->
+                                    <div class="process-step" id="cs3-step-res">
+                                        <div class="process-step-header">05. Results & Lessons</div>
+                                        <div class="process-step-title">Sanitized and Precompiled Queries</div>
+                                        <div class="process-step-content">
+                                            <strong>Result:</strong> Inputs containing SQL control characters are
+                                            treated strictly as query string values, avoiding execution hijackings.<br>
+                                            <strong>Lessons:</strong> Always prioritize parameterized variables in
+                                            database integrations. Beyond security, prepared queries run faster due to
+                                            execution plan caching.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 6: CONTACT
+             ========================================== -->
+        <section id="contact">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-5">
+                        <h2 class="section-title">Get In Touch</h2>
+                        <p class="section-subtitle mb-4">Let's discuss opportunities, backend architectures, or Java
+                            project collaboration.</p>
+
+                        <div class="contact-info-wrap">
+                            <div class="contact-info-item" id="info-email">
+                                <div class="contact-info-icon"><i class="bi bi-envelope-fill"></i></div>
+                                <div class="contact-info-text">
+                                    <h4>Email Address</h4>
+                                    <a href="mailto:abhishekramani2528@gmail.com">abhishekramani2528@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-info-item" id="info-linkedin">
+                                <div class="contact-info-icon"><i class="bi bi-linkedin"></i></div>
+                                <div class="contact-info-text">
+                                    <h4>LinkedIn</h4>
+                                    <a href="https://www.linkedin.com/in/abhishek-ramani-b70866292/" target="_blank"
+                                        rel="noopener noreferrer">linkedin.com/abhishek-ramani</a>
+                                </div>
+                            </div>
+                            <div class="contact-info-item" id="info-github">
+                                <div class="contact-info-icon"><i class="bi bi-github"></i></div>
+                                <div class="contact-info-text">
+                                    <h4>GitHub</h4>
+                                    <a href="https://github.com/Abhishekpatel2585" target="_blank"
+                                        rel="noopener noreferrer">github.com/abhishek-ramani</a>
+                                </div>
+                            </div>
+                            <div class="contact-info-item" id="info-leetcode">
+                                <div class="contact-info-icon"><i class="bi bi-code-slash"></i></div>
+                                <div class="contact-info-text">
+                                    <h4>LeetCode</h4>
+                                    <a href="https://leetcode.com/u/Abhishek_Ramani/" target="_blank"
+                                        rel="noopener noreferrer">leetcode.com/Abhishek Ramani</a>
+                                </div>
+                            </div>
+                            <div class="contact-info-item" id="info-phone">
+                                <div class="contact-info-icon"><i class="bi bi-telephone-fill"></i></div>
+                                <div class="contact-info-text">
+                                    <h4>Phone Number</h4>
+                                    <p>+91 8320273768</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <div class="contact-card">
+                            <h3 class="mb-4">Send a Message</h3>
+
+                            <form id="contact-form" novalidate>
+                                <div class="form-group-custom">
+                                    <label for="form-name" class="form-label-custom">Your Name</label>
+                                    <input type="text" id="form-name" class="form-control-custom"
+                                        placeholder="e.g., Jane Doe" required>
+                                    <div class="invalid-feedback-custom" id="err-name">Please enter your name.</div>
+                                </div>
+                                <div class="form-group-custom">
+                                    <label for="form-email" class="form-label-custom">Email Address</label>
+                                    <input type="email" id="form-email" class="form-control-custom"
+                                        placeholder="e.g., jane@example.com" required>
+                                    <div class="invalid-feedback-custom" id="err-email">Please enter a valid email
+                                        address.</div>
+                                </div>
+                                <div class="form-group-custom">
+                                    <label for="form-subject" class="form-label-custom">Subject</label>
+                                    <input type="text" id="form-subject" class="form-control-custom"
+                                        placeholder="e.g., Java developer opening" required>
+                                    <div class="invalid-feedback-custom" id="err-subject">Please enter a subject.</div>
+                                </div>
+                                <div class="form-group-custom">
+                                    <label for="form-message" class="form-label-custom">Message Details</label>
+                                    <textarea id="form-message" rows="5" class="form-control-custom"
+                                        placeholder="Describe the details here..." required></textarea>
+                                    <div class="invalid-feedback-custom" id="err-message">Please enter a message.</div>
+                                </div>
+
+                                <button type="submit" class="btn btn-custom-primary w-100 mt-2" id="submit-btn">
+                                    <i class="bi bi-send-fill me-2"></i>Send Message
+                                </button>
+
+                                <div class="submit-status-message" id="form-status"></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================
+         FOOTER
+         ========================================== -->
+    <footer class="footer-custom">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                    <a href="#hero" class="footer-logo">
+                        <i class="bi bi-terminal-fill text-accent"></i> Abhishek<span>.</span>Ramani
+                    </a>
+                    <p class="footer-quote">
+                        "Building software is not only about writing code. It is about understanding problems, making
+                        thoughtful decisions, and creating meaningful solutions."
+                    </p>
+                </div>
+                <div class="col-lg-6 text-lg-end">
+                    <div class="footer-social-links mb-3">
+                        <a href="https://github.com/Abhishekpatel2585" target="_blank" rel="noopener noreferrer"
+                            class="footer-social-btn" title="GitHub"><i class="bi bi-github"></i></a>
+                        <a href="https://www.linkedin.com/in/abhishek-ramani-b70866292/" target="_blank"
+                            rel="noopener noreferrer" class="footer-social-btn" title="LinkedIn"><i
+                                class="bi bi-linkedin"></i></a>
+                        <a href="https://leetcode.com/u/Abhishek_Ramani/" target="_blank" rel="noopener noreferrer"
+                            class="footer-social-btn" title="LeetCode"><i class="bi bi-code-slash"></i></a>
+                        <a href="assets/Abhishek Resume.pdf" class="footer-social-btn" download
+                            title="Download Resume"><i class="bi bi-file-earmark-pdf-fill"></i></a>
+                    </div>
+                    <div class="d-flex justify-content-lg-end flex-wrap gap-3">
+                        <span class="text-secondary-custom">abhishekramani2528@gmail.com</span>
+                        <span class="text-secondary-custom">|</span>
+                        <span class="text-secondary-custom">+91 8320273768</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+                <p class="mb-0">&copy; 2026 Abhishek Ramani. All rights reserved.</p>
+                <p class="mb-0">Designed &amp; Developed with Java backend principles in mind.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 Bundle JS (Popper included) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
